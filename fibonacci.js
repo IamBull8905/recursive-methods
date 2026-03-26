@@ -25,6 +25,4 @@ function fibsRec(num) {
   return fibs;
 };
 
-console.log(fibsRec(8));
-
 export { generateFibonacci, fibsRec };
