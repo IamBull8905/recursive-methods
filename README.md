@@ -1,1 +1,2 @@
 # recursive-methods
+This is the seventh project in The Odin Project enabling me to learn and practice recursive techniques using Javascript. I built a fibonacci sequence generator and even a merge sort! I also learnt how to run Javascript code in the console.
